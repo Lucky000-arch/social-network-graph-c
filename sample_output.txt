@@ -1,0 +1,261 @@
+﻿
+  ==============================================
+   🌐  SOCIAL NETWORK ANALYSIS SYSTEM
+      Graph-Based Friend Recommendation
+      BFS · DFS · Adjacency List · Files
+  ==============================================
+
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID :   Name    :   [✓] 'Alice' (ID:101) added to network.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID :   Name    :   [✓] 'Bob' (ID:102) added to network.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID :   Name    :   [✓] 'Charlie' (ID:103) added to network.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID :   Name    :   [✓] 'Diana' (ID:104) added to network.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID :   Name    :   [✓] 'Eve' (ID:105) added to network.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID :   Name    :   [✓] 'Frank' (ID:106) added to network.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Alice ↔ Bob are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Alice ↔ Charlie are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Bob ↔ Charlie are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Bob ↔ Diana are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Charlie ↔ Diana are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Charlie ↔ Eve are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Diana ↔ Eve are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2:   [✓] Frank ↔ Alice are now friends.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice: ======================================================
+  📊 NETWORK GRAPH  (6 users)
+======================================================
+  [101] Alice          → Frank, Charlie, Bob
+  [102] Bob            → Diana, Charlie, Alice
+  [103] Charlie        → Eve, Diana, Bob, Alice
+  [104] Diana          → Eve, Charlie, Bob
+  [105] Eve            → Diana, Charlie
+  [106] Frank          → Alice
+======================================================
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID : ----------------------------------------------------
+  🔍 Suggestions for Alice (BFS Level-2)
+----------------------------------------------------
+  [104] Diana              | Mutual Friends: 2 | ★★☆ Moderate
+  [105] Eve                | Mutual Friends: 1 | ★☆☆ Weak    
+----------------------------------------------------
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2: ----------------------------------------------------
+  [✓] Users are CONNECTED in the network. (DFS)
+----------------------------------------------------
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   User ID 1:   User ID 2: ----------------------------------------------------
+  [✓] Users are CONNECTED in the network. (DFS)
+----------------------------------------------------
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   [✓] Exported to 'network.dot'
+  ▶  Visualise: neato -Tpng network.dot -o network.png
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   [✓] Network saved to 'network.dat'.
+  -------------------------------------
+    1. Add User
+    2. Add Friendship
+    3. View Network (Adjacency List)
+    4. Friend Suggestions  [BFS]
+    5. Check Connectivity  [DFS]
+    6. Export Graphviz (.dot)
+    7. Save Network
+    0. Exit
+  -------------------------------------
+  → Choice:   [✓] Network saved to 'network.dat'.
+
+  Goodbye! Data saved. 👋
+
+

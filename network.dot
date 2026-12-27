@@ -1,0 +1,35 @@
+graph SocialNetwork {
+  layout=neato; overlap=false; splines=true; bgcolor=white; pad=0.4; dpi=150;
+  graph [label="Social Network Graph\n10 users | Undirected Graph"
+         fontsize=20 fontname="Arial Bold" labelloc=t];
+  node [shape=circle style=filled fillcolor="#d0ebff" color="#1971c2"
+         penwidth=2 fontsize=11 fontname="Arial" width=1.0];
+  edge [color="#495057" penwidth=1.5 len=2.2];
+
+  101 [label="Liam\n(ID:101)"];
+  102 [label="Emma\n(ID:102)"];
+  103 [label="Noah\n(ID:103)"];
+  104 [label="Olivia\n(ID:104)"];
+  105 [label="William\n(ID:105)"];
+  106 [label="Ava\n(ID:106)"];
+  107 [label="James\n(ID:107)"];
+  108 [label="Isabella\n(ID:108)"];
+  109 [label="Oliver\n(ID:109)"];
+  110 [label="Sophia\n(ID:110)"];
+
+  101 -- 107;
+  101 -- 106;
+  101 -- 105;
+  102 -- 104;
+  102 -- 108;
+  102 -- 109;
+  103 -- 107;
+  103 -- 110;
+  103 -- 108;
+  104 -- 107;
+  104 -- 106;
+  105 -- 109;
+  105 -- 110;
+  106 -- 109;
+  108 -- 110;
+}
